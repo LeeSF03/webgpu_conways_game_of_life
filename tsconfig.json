@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    /* ---- Output / Target ---- */
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    /* ---- Browser Environment ---- */
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "strict": true,
+    "allowJs": false,
+    "isolatedModules": true,
+
+    /* ---- Paths & Resolution ---- */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+
+    /* ---- Emit Settings ---- */
+    "removeComments": true,
+    "sourceMap": true,
+
+    /* ---- JSX (optional) ---- */
+    // "jsx": "react-jsx",      // enable this if using React
+
+    /* ---- Import Behavior ---- */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+
+    /* ---- Skip Node.js types ---- */
+    "types": ["@webgpu/types"]
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
